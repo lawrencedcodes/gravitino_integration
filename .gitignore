@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Large video files (exceed GitHub 100 MB limit)
+*.mov
